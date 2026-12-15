@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chestnut",
+    "name": "Chestnut",
+    "cat": "wildlife-trees",
+    "price": 28,
+    "lead": "A starting point for your wildlife planting.",
+    "description": "Build your planting around a tree with a place in the wildlife collection. Exact species, varieties, and growing guidance will be added with Zac\u2019s nursery notes.",
+    "theme": "chestnut",
+    "label": "Wildlife collection"
+  },
+  {
+    "id": "persimmon",
+    "name": "Persimmon",
+    "cat": "wildlife-trees",
+    "price": 32,
+    "lead": "A little autumn color. A lot to look forward to.",
+    "description": "Explore persimmon as part of the Opossum Trot wildlife collection. We\u2019ll add confirmed varieties, pollination details, and planting guidance before plants go on sale.",
+    "theme": "persimmon",
+    "label": "Wildlife collection"
+  },
+  {
+    "id": "pawpaw",
+    "name": "Pawpaw",
+    "cat": "landscape-trees",
+    "price": 35,
+    "lead": "Make space for something a little unexpected.",
+    "description": "Meet the first tree in our landscape collection. Variety, mature size, site requirements, and pollination information will follow with the final nursery listing.",
+    "theme": "pawpaw",
+    "label": "Landscape collection"
+  },
+  {
+    "id": "mimosa",
+    "name": "Mimosa",
+    "cat": "phytotherapeutics",
+    "price": 24,
+    "lead": "The beginning of our botanical collection.",
+    "description": "Mimosa introduces the phytotherapeutics collection. This mockup presents a live-plant listing; the exact species and final product format are still to be confirmed.",
+    "theme": "mimosa",
+    "label": "Botanical collection"
+  }
+]
