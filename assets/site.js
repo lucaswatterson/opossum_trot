@@ -1,5 +1,23 @@
 (() => {
   'use strict';
+  const themeButton = document.querySelector('.theme-toggle');
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    const next = theme === 'dark' ? 'light' : 'dark';
+    themeButton.setAttribute('aria-label', `Switch to ${next} mode`);
+    themeButton.title = `Switch to ${next} mode`;
+    themeButton.querySelector('[data-theme-label]').textContent = next === 'dark' ? 'Dark' : 'Light';
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#17251c' : '#263c2c';
+  }
+  applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+  themeButton.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(theme);
+    try { localStorage.setItem('opossum-trot-theme', theme); } catch { /* Switching still works on this page. */ }
+  });
+  window.addEventListener('storage', event => {
+    if (event.key === 'opossum-trot-theme') applyTheme(event.newValue === 'dark' ? 'dark' : 'light');
+  });
   const products = {
     chestnut: {name: 'Chestnut', price: 28},
     persimmon: {name: 'Persimmon', price: 32},

@@ -18,6 +18,10 @@ The committed HTML is ready to serve without a build step. Shared page templates
 - Phytotherapeutics: mimosa
 - Preview shopping bag
 
+## Appearance
+
+Use the sun/moon button beside the bag to switch between light and dark mode. The original light design is the default; the chosen mode is saved in browser storage and applied before page rendering on later visits.
+
 ## Mockup boundaries
 
 Prices, stock status, plant sizing, and About copy are drafts. Product illustrations are explicitly labeled placeholders. Product species and varieties require confirmation. The phytotherapeutics product format also requires confirmation; no medical claims are made. `zac@example.com` is an intentional placeholder contact supplied for this mockup.

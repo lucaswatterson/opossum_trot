@@ -5,3 +5,34 @@
 @media(max-width:560px){.preview-bar{padding:8px 22px;line-height:1.5}.preview-bar span{padding:0 4px}.hero{height:680px;min-height:0;max-height:none}.hero-copy{padding-top:92px}.hero h1{font-size:4.7rem}.hero-copy .eyebrow{font-size:.65rem}.hero-copy>p:not(.eyebrow){font-size:.94rem;max-width:290px}.hero-copy br:not(h1 br){display:none}.hero-photo{object-position:57% 50%}.hero-shade{background:linear-gradient(90deg,#10271bb8,#10271b40)}.hero-caption{left:7%;right:7%;font-size:.63rem;gap:18px}.hero-caption span:last-child{text-align:right}.section{padding:55px 6%}.intro h2{font-size:2.65rem}.section-heading h2{font-size:2.5rem}.collection-grid{grid-template-columns:1fr;gap:40px}.collection-image{height:350px;margin-bottom:20px}.collection-card h3{font-size:2rem;margin-bottom:16px}.collection-card .eyebrow{font-size:.68rem}.collection-card .text-link{font-size:.86rem}.collection-image span{font-size:.73rem;left:16px;bottom:16px;padding:5px 10px}.story-band{grid-template-columns:1fr}.story-photo{height:440px}.story-copy{padding:48px 8%}.story-copy h2{font-size:2.8rem}.story-copy p:not(.eyebrow){font-size:.94rem}.product-grid{gap:35px 16px}.card-meta{flex-direction:column;gap:3px}.product-card h3{font-size:1.6rem}.product-card p{font-size:.78rem;min-height:58px}.product-card .text-link{font-size:.72rem}.image-label{font-size:.53rem;left:6px;right:6px;bottom:6px;line-height:1.3}.season-note{gap:24px}.season-note p{font-size:1.55rem}.season-note span{font-size:1rem}.contact h2{font-size:2.4rem}footer{grid-template-columns:1fr;gap:12px}footer p,footer span{text-align:left}footer p{margin:0}.category-hero{grid-template-columns:1fr;padding-top:15px;padding-bottom:20px;gap:32px}.category-hero h1{font-size:3.6rem}.category-hero figure img{height:360px}.category-hero .breadcrumb{margin-bottom:30px}.category-hero .eyebrow{margin-bottom:20px}.category-hero figcaption{font-size:.73rem}.category-products{grid-template-columns:repeat(2,minmax(0,1fr))}.category-products .product-card:only-child{grid-column:1/-1;max-width:360px}.category-products .product-card:only-child .image-label{font-size:.7rem}.product-detail{grid-template-columns:1fr;gap:25px;padding-bottom:45px}.product-visual{position:relative;top:0;min-height:0}.product-visual img{min-height:0;height:440px}.product-visual .image-label{font-size:.65rem}.product-info h1{font-size:4.2rem}.product-info{padding:0}.product-lead{font-size:1.4rem}.purchase-row .button{font-size:.85rem}.purchase-row input{width:80px}.product-breadcrumb{font-size:.7rem}.cart-layout{grid-template-columns:1fr;gap:40px}.cart-item{grid-template-columns:75px 1fr auto;gap:15px}.cart-item h2{font-size:1.5rem}.cart-page h1{font-size:4rem}.category-products .product-card:only-child p{min-height:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media(max-width:560px){.product-info h1{font-size:clamp(3rem,16vw,4.2rem)}}
+
+/* Appearance control stays available on every page, including mobile. */
+:root{color-scheme:light}
+.site-header{gap:28px}
+.theme-toggle{display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;gap:8px;min-width:78px;min-height:40px;padding:8px 12px;border:1px solid #cbd0c1;border-radius:24px;background:transparent;color:inherit;font-size:.8rem}
+.theme-toggle:hover{background:#e9ecdf}
+.sun-icon{display:none}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#17251c;color:#eceee2}
+html[data-theme="dark"] .brand-mark img{filter:brightness(0) saturate(100%) invert(94%) sepia(9%) saturate(250%) hue-rotate(24deg) brightness(100%) contrast(88%)}
+html[data-theme="dark"] .moon-icon{display:none}
+html[data-theme="dark"] .sun-icon{display:block}
+html[data-theme="dark"] :is(.theme-toggle,.bag-link [data-cart-count],select,input){border-color:#71816c}
+html[data-theme="dark"] .theme-toggle:hover{background:#304432}
+html[data-theme="dark"] :is(.small,.draft-note,.intro p:not(.eyebrow),.collection-card .eyebrow,.card-meta,.product-card p,.contact p:not(.eyebrow),footer,.breadcrumb,.product-breadcrumb,.category-hero p:not(.eyebrow),.category-hero figcaption,.collection-note,.editor-note p,.price span,.product-info>p:not(.price):not(.product-lead):not(.eyebrow),.plant-details details p,.cart-summary p,.cart-item p,.remove){color:#bac5b1}
+html[data-theme="dark"] :is(.card-meta span:last-child,.footer-brand,.menu-toggle){color:#eceee2}
+html[data-theme="dark"] :is(.collections,footer,.related,.plant-details details,.cart-item,.total-row,.season-note){border-color:#42513e}
+html[data-theme="dark"] :is(.season-note,.editor-note,.cart-summary){background:#26392b}
+html[data-theme="dark"] .story-band{background:#203325}
+html[data-theme="dark"] .collection-image span{background:#233627;color:#eef0e5}
+html[data-theme="dark"] .image-label{background:#233627f2;color:#e6ebda}
+html[data-theme="dark"] .button:not(.light){background:#c5d3ad;border-color:#c5d3ad;color:#1c2d20}
+html[data-theme="dark"] .button:not(.light):hover{background:#d6e1c3}
+html[data-theme="dark"] :is(select,input){color:#eceee2;background-color:#203325}
+html[data-theme="dark"] select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23eceee2' stroke-width='1.5'/%3E%3C/svg%3E")}
+html[data-theme="dark"] .skip-link{background:#26392b;color:#eceee2}
+html[data-theme="dark"] .toast{background:#d5dfc4;color:#17251c}
+html[data-theme="dark"] :is(a,button,summary,input,select):focus-visible{outline-color:#dfa47c}
+@media(min-width:801px) and (max-width:1100px){.site-header{gap:17px}nav{gap:15px}.theme-toggle{min-width:40px;padding:8px}.theme-toggle [data-theme-label]{display:none}}
+@media(max-width:800px){.site-header{gap:12px}.theme-toggle{min-width:40px;padding:8px}.theme-toggle [data-theme-label]{display:none}html[data-theme="dark"] nav{background:#17251c;border-color:#42513e}}
+@media(max-width:560px){.brand-mark{width:110px;height:56px}.brand-mark img{width:110px;height:110px;margin-top:-29px}.site-header{gap:10px}.menu-toggle{gap:6px}.bag-link{gap:5px}}
