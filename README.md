@@ -2,7 +2,7 @@
 
 A static nursery storefront preview built with HTML, CSS, and JavaScript.
 
-**Site:** https://opossumtrot.com/ (custom-domain DNS setup in progress)
+**Site:** https://opossumtrot.com/ (DNS configured; HTTPS activation pending)
 
 ## Local preview
 
@@ -36,9 +36,9 @@ The homepage uses a still-photo hero. A future drone video can replace the hero 
 
 GitHub Pages serves the root of the `main` branch. The root `CNAME` file sets the custom domain to `opossumtrot.com`; retain it when rebuilding the site.
 
-DNS is managed at Squarespace. Configure four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Set `www` to a `CNAME` pointing to `lucaswatterson.github.io`. After DNS validation and certificate issuance, enable Enforce HTTPS in GitHub Pages settings.
+DNS is managed at Squarespace using its GitHub Pages preset. Four `A` records for `@` point to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. The corresponding GitHub Pages IPv6 `AAAA` records are also configured. The `www` `CNAME` points to `lucaswatterson.github.io`. After DNS validation and certificate issuance, enable Enforce HTTPS in GitHub Pages settings.
 
- Push a change to `main` to publish an update. No third-party packages, remotely hosted fonts, tracking scripts, or image services are required. The Allura script font is bundled locally with its SIL Open Font License in `assets/fonts/`.
+Push a change to `main` to publish an update. No third-party packages, remotely hosted fonts, tracking scripts, or image services are required. The Allura script font is bundled locally with its SIL Open Font License in `assets/fonts/`.
 
 ## Verification
 
