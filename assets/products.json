@@ -32,11 +32,11 @@
   {
     "id": "mimosa",
     "name": "Mimosa",
-    "cat": "phytotherapeutics",
+    "cat": "botanicals",
     "price": 24,
     "lead": "A selection for the purpose at hand.",
-    "description": "Our mission is to provide healthy plants with good genetics for the purpose at hand. Mimosa is included in our phytotherapeutics collection preview. Please reach out to discuss what you are looking for; the exact species and final product format for this listing are still to be confirmed.",
+    "description": "Our mission is to provide healthy plants with good genetics for the purpose at hand. Mimosa is included in our botanicals collection preview. Please reach out to discuss what you are looking for; the exact species and final product format for this listing are still to be confirmed.",
     "theme": "mimosa",
-    "label": "Phytotherapeutics"
+    "label": "Botanicals"
   }
 ]

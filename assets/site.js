@@ -41,6 +41,9 @@
   function updateCount() {
     const count = Object.values(cart).reduce((total, n) => total + n, 0);
     document.querySelectorAll('[data-cart-count]').forEach(el => {el.textContent = count;});
+    document.querySelectorAll('.bag-link').forEach(el => {
+      el.setAttribute('aria-label', `Shopping bag, ${count} ${count === 1 ? 'item' : 'items'}`);
+    });
   }
   let toastTimer;
   function announce(text) {
@@ -55,11 +58,15 @@
   menu.addEventListener('click', () => {
     const open = menu.getAttribute('aria-expanded') !== 'true';
     menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.title = open ? 'Close menu' : 'Open menu';
     navigation.classList.toggle('open', open);
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
       menu.setAttribute('aria-expanded', 'false');
+      menu.setAttribute('aria-label', 'Open menu');
+      menu.title = 'Open menu';
       navigation.classList.remove('open');
       menu.focus();
     }

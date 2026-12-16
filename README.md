@@ -15,7 +15,7 @@ The committed HTML is ready to serve without a build step. Shared page templates
 - About homepage
 - Wildlife Trees: chestnut and persimmon
 - Landscape Trees: pawpaw
-- Phytotherapeutics: mimosa
+- Botanicals: mimosa
 - Preview shopping bag
 
 ## Appearance
@@ -24,7 +24,7 @@ Use the sun/moon button beside the bag to switch between light and dark mode. Th
 
 ## Mockup boundaries
 
-The About story and editorial copy are adapted from Zac’s account of the property, planting history, orchard practices, and mission. Geographic details remain omitted at the owner’s request. Prices, stock status, and plant sizing are still drafts. Product illustrations are explicitly labeled placeholders. Product species and varieties require confirmation. The phytotherapeutics product format also requires confirmation; no medical claims are made. `zac@example.com` is an intentional placeholder contact supplied for this mockup.
+The About story and editorial copy are adapted from Zac’s account of the property, planting history, orchard practices, and mission. Geographic details remain omitted at the owner’s request. Prices, stock status, and plant sizing are still drafts. Product illustrations are explicitly labeled placeholders. Product species and varieties require confirmation. The botanicals product format also requires confirmation; no medical claims are made. `zac@example.com` is an intentional placeholder contact supplied for this mockup.
 
 The bag uses local browser storage; it accepts no payments and creates no orders. Checkout, live inventory, shipping, and backend work are future phases. Search indexing is disabled while this is a mockup.
 
