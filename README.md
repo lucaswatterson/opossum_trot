@@ -2,7 +2,7 @@
 
 A static nursery storefront preview built with HTML, CSS, and JavaScript.
 
-**Preview:** https://lucaswatterson.github.io/opossum_trot/
+**Site:** https://opossumtrot.com/ (custom-domain DNS setup in progress)
 
 ## Local preview
 
@@ -34,7 +34,11 @@ The homepage uses a still-photo hero. A future drone video can replace the hero 
 
 ## Deployment
 
-GitHub Pages serves the root of the `main` branch. Push a change to `main` to publish an update. No third-party packages, remotely hosted fonts, tracking scripts, or image services are required. The Allura script font is bundled locally with its SIL Open Font License in `assets/fonts/`.
+GitHub Pages serves the root of the `main` branch. The root `CNAME` file sets the custom domain to `opossumtrot.com`; retain it when rebuilding the site.
+
+DNS is managed at Squarespace. Configure four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Set `www` to a `CNAME` pointing to `lucaswatterson.github.io`. After DNS validation and certificate issuance, enable Enforce HTTPS in GitHub Pages settings.
+
+ Push a change to `main` to publish an update. No third-party packages, remotely hosted fonts, tracking scripts, or image services are required. The Allura script font is bundled locally with its SIL Open Font License in `assets/fonts/`.
 
 ## Verification
 
