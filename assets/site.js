@@ -81,7 +81,7 @@
     if (!cartItems) return;
     const entries = Object.entries(cart);
     if (!entries.length) {
-      cartItems.innerHTML = `<div class="empty-bag"><h2>A little room to grow.</h2><p>Your bag is empty. Find something you’d love to plant.</p><a class="button" href="${new URL('./#collections', base).href}">Explore the collections</a></div>`;
+      cartItems.innerHTML = `<div class="empty-bag"><h2>Find your planting.</h2><p>Your bag is empty. Explore the plants, or reach out for help finding the right selection for your needs.</p><a class="button" href="${new URL('./#collections', base).href}">Explore the collections</a></div>`;
     } else {
       cartItems.innerHTML = entries.map(([id, quantity]) => {
         const p = products[id];

@@ -4,39 +4,39 @@
     "name": "Chestnut",
     "cat": "wildlife-trees",
     "price": 28,
-    "lead": "A starting point for your wildlife planting.",
-    "description": "Build your planting around a tree with a place in the wildlife collection. Exact species, varieties, and growing guidance will be added with Zac\u2019s nursery notes.",
+    "lead": "From wildlife plantings to culinary chestnuts.",
+    "description": "Our orchard began with trees to support wildlife. As the rabbit-hole deepened, culinary chestnuts joined the ranks. Opossum Trot has been a proving ground for the hardiness of cultivars and seedlings of improved genetics. Tell us whether you are planting for wildlife or human consumption, and we\u2019ll help you find the right selection.",
     "theme": "chestnut",
-    "label": "Wildlife collection"
+    "label": "Wildlife and human consumption"
   },
   {
     "id": "persimmon",
     "name": "Persimmon",
     "cat": "wildlife-trees",
     "price": 32,
-    "lead": "A little autumn color. A lot to look forward to.",
-    "description": "Explore persimmon as part of the Opossum Trot wildlife collection. We\u2019ll add confirmed varieties, pollination details, and planting guidance before plants go on sale.",
+    "lead": "Unique cultivars with a place in the mix.",
+    "description": "Unique cultivars of persimmon joined our orchard alongside genetics from quiet corners of the US that boasted special qualities we wanted in the mix. If you are planting for particular wildlife needs or seeking a low-maintenance selection for human consumption, please reach out. We are happy to help you find the right planting.",
     "theme": "persimmon",
-    "label": "Wildlife collection"
+    "label": "Part of our wild orchard"
   },
   {
     "id": "pawpaw",
     "name": "Pawpaw",
     "cat": "landscape-trees",
     "price": 35,
-    "lead": "Make space for something a little unexpected.",
-    "description": "Meet the first tree in our landscape collection. Variety, mature size, site requirements, and pollination information will follow with the final nursery listing.",
+    "lead": "From enduring native patches to unique cultivars.",
+    "description": "Pawpaw has a place in both the old and the new at Opossum Trot. Unique cultivars joined our plantings, while native pawpaw patches revealed what had been here all along. With a little protection and attention, these established natives are now thriving amidst the new plantings. Let us help you choose a pawpaw for your needs.",
     "theme": "pawpaw",
-    "label": "Landscape collection"
+    "label": "Natives and new plantings"
   },
   {
     "id": "mimosa",
     "name": "Mimosa",
     "cat": "phytotherapeutics",
     "price": 24,
-    "lead": "The beginning of our botanical collection.",
-    "description": "Mimosa introduces the phytotherapeutics collection. This mockup presents a live-plant listing; the exact species and final product format are still to be confirmed.",
+    "lead": "A selection for the purpose at hand.",
+    "description": "Our mission is to provide healthy plants with good genetics for the purpose at hand. Mimosa is included in our phytotherapeutics collection preview. Please reach out to discuss what you are looking for; the exact species and final product format for this listing are still to be confirmed.",
     "theme": "mimosa",
-    "label": "Botanical collection"
+    "label": "Phytotherapeutics"
   }
 ]
