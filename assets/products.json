@@ -1,6 +1,7 @@
 [
   {
     "id": "chestnut",
+    "latin": "Castanea spp.",
     "name": "Chestnut",
     "cat": "wildlife-trees",
     "price": 28,
@@ -11,6 +12,7 @@
   },
   {
     "id": "persimmon",
+    "latin": "Diospyros spp.",
     "name": "Persimmon",
     "cat": "wildlife-trees",
     "price": 32,
@@ -21,6 +23,7 @@
   },
   {
     "id": "pawpaw",
+    "latin": "Asimina triloba",
     "name": "Pawpaw",
     "cat": "landscape-trees",
     "price": 35,
@@ -31,12 +34,24 @@
   },
   {
     "id": "mimosa",
+    "latin": "Albizia julibrissin",
     "name": "Mimosa",
     "cat": "botanicals",
     "price": 24,
     "lead": "A selection for the purpose at hand.",
     "description": "Our mission is to provide healthy plants with good genetics for the purpose at hand. Mimosa is included in our botanicals collection preview. Please reach out to discuss what you are looking for; the exact species and final product format for this listing are still to be confirmed.",
     "theme": "mimosa",
+    "label": "Botanicals"
+  },
+  {
+    "id": "american-black-elderberry",
+    "name": "American Black Elderberry",
+    "latin": "Sambucus canadensis",
+    "cat": "botanicals",
+    "price": 22,
+    "lead": "A native with a place in the orchard.",
+    "description": "Native elderberry is part of the mixed hardwoods and meadows that make Opossum Trot what it is. American Black Elderberry joins our Botanicals collection with the same purpose: healthy plants with good genetics for the planting at hand. Reach out to discuss your site and the selection that fits your needs.",
+    "theme": "elderberry",
     "label": "Botanicals"
   }
 ]

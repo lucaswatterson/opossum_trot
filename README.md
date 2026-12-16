@@ -15,7 +15,7 @@ The committed HTML is ready to serve without a build step. Shared page templates
 - About homepage
 - Wildlife Trees: chestnut and persimmon
 - Landscape Trees: pawpaw
-- Botanicals: mimosa
+- Botanicals: mimosa and American Black Elderberry
 - Preview shopping bag
 
 ## Appearance
@@ -34,8 +34,16 @@ The homepage uses a still-photo hero. A future drone video can replace the hero 
 
 ## Deployment
 
-GitHub Pages serves the root of the `main` branch. Push a change to `main` to publish an update. No third-party packages, external fonts, tracking scripts, or image services are required.
+GitHub Pages serves the root of the `main` branch. Push a change to `main` to publish an update. No third-party packages, remotely hosted fonts, tracking scripts, or image services are required. The Allura script font is bundled locally with its SIL Open Font License in `assets/fonts/`.
 
 ## Verification
 
 Run `python3 scripts/check.py` to check local page links, images, and photo metadata. Run `node --check assets/site.js` for JavaScript syntax validation.
+
+## Botanical names
+
+Botanical names appear beneath common names on product cards, product pages, and in the bag, using the locally hosted Allura script face. Chestnut (`Castanea spp.`) and persimmon (`Diospyros spp.`) remain at genus level until the nursery selections are confirmed. Mimosa is provisionally identified as the pink-flowered silk tree (`Albizia julibrissin`), explicitly flagged on its product page.
+
+Name references: [NC State Extension: American elderberry](https://plants.ces.ncsu.edu/plants/sambucus-canadensis/), [pawpaw](https://plants.ces.ncsu.edu/plants/asimina-triloba/), [mimosa](https://plants.ces.ncsu.edu/plants/albizia-julibrissin/), and [chestnut and persimmon genera](https://gardening.ces.ncsu.edu/wp-content/uploads/2020/11/Table1.1.pdf). The elderberry name `Sambucus canadensis` is also treated as `Sambucus nigra` subsp. `canadensis` by some authorities.
+
+Font source: [Google Fonts: Allura](https://github.com/google/fonts/tree/main/ofl/allura).

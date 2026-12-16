@@ -19,10 +19,11 @@
     if (event.key === 'opossum-trot-theme') applyTheme(event.newValue === 'dark' ? 'dark' : 'light');
   });
   const products = {
-    chestnut: {name: 'Chestnut', price: 28},
-    persimmon: {name: 'Persimmon', price: 32},
-    pawpaw: {name: 'Pawpaw', price: 35},
-    mimosa: {name: 'Mimosa', price: 24}
+    chestnut: {name: 'Chestnut', latin: 'Castanea spp.', price: 28},
+    persimmon: {name: 'Persimmon', latin: 'Diospyros spp.', price: 32},
+    pawpaw: {name: 'Pawpaw', latin: 'Asimina triloba', price: 35},
+    mimosa: {name: 'Mimosa', latin: 'Albizia julibrissin', price: 24},
+    'american-black-elderberry': {name: 'American Black Elderberry', latin: 'Sambucus canadensis', price: 22}
   };
   const base = new URL('../', document.currentScript.src);
   const key = 'opossum-trot-preview-bag-v1';
@@ -92,7 +93,7 @@
     } else {
       cartItems.innerHTML = entries.map(([id, quantity]) => {
         const p = products[id];
-        return `<article class="cart-item"><a href="${new URL(`plants/${id}/`, base).href}" tabindex="-1" aria-hidden="true"><img src="${new URL(`assets/images/${id}.svg`, base).href}" alt=""></a><div><h2><a href="${new URL(`plants/${id}/`, base).href}">${p.name}</a></h2><p>${money(p.price)} each · Sample price</p><button class="remove" data-remove="${id}" aria-label="Remove ${p.name}">Remove</button></div><div><label for="cart-${id}">Quantity</label><input id="cart-${id}" data-quantity="${id}" type="number" min="1" max="20" value="${quantity}"></div></article>`;
+        return `<article class="cart-item"><a href="${new URL(`plants/${id}/`, base).href}" tabindex="-1" aria-hidden="true"><img src="${new URL(`assets/images/${id}.svg`, base).href}" alt=""></a><div><h2><a href="${new URL(`plants/${id}/`, base).href}">${p.name}</a></h2><p class="botanical-name">${p.latin}</p><p>${money(p.price)} each · Sample price</p><button class="remove" data-remove="${id}" aria-label="Remove ${p.name}">Remove</button></div><div><label for="cart-${id}">Quantity</label><input id="cart-${id}" data-quantity="${id}" type="number" min="1" max="20" value="${quantity}"></div></article>`;
       }).join('');
     }
     document.querySelector('[data-cart-total]').textContent = money(entries.reduce((sum, [id, qty]) => sum + products[id].price * qty, 0));
